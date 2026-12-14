@@ -4,4 +4,4 @@
 <img width="512" alt="made by @dmutt7" src="https://github.com/user-attachments/assets/25767289-e0d8-4709-8360-c4c1bfabf993" />
 
 
-> " got nothing but love for you , fall more in love every day ... valentine !!! "
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Yellowtail&size=25&duration=4000&pause=500&color=CBF419&center=true&vCenter=true&width=435&separator=%3C&lines=drive+back+baby+to+me%2C%3Cfast+in+your+car!!!%3Ci'm+here+waitin'...%3Ccrash+into+me+REAL+HARD!!!+;-%29)](https://git.io/typing-svg)
